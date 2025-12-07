@@ -1,0 +1,7 @@
+body{
+    width: 1300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
